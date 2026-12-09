@@ -1,79 +1,20 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#17181b">
-  <meta name="description" content="Morales Life OS — seu sistema pessoal de organização.">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <title>Morales Life OS</title>
-</head>
-<body>
-  <section id="auth" class="auth-screen">
-    <div class="auth-card">
-      <div class="brand-mark">M<span>.</span></div>
-      <p class="eyebrow">PERSONAL OPERATING SYSTEM</p>
-      <h1>Morales Life OS</h1>
-      <p class="muted">Sua vida organizada em um só lugar.</p>
-      <form id="auth-form">
-        <label>E-mail<input id="auth-email" type="email" autocomplete="username" required placeholder="voce@email.com"></label>
-        <label>Senha<input id="auth-password" type="password" autocomplete="current-password" minlength="6" required placeholder="Mínimo de 6 caracteres"></label>
-        <button class="primary full" id="auth-submit" type="submit">Entrar</button>
-      </form>
-      <button class="text-button" id="auth-toggle" type="button">Criar minha conta</button>
-      <p class="auth-note">Acesso privado. Seus dados são vinculados à sua conta.</p>
-      <p id="auth-error" class="error-text" role="alert"></p>
-    </div>
-  </section>
-
-  <div id="app" class="app-shell hidden">
-    <aside class="sidebar" id="sidebar">
-      <a class="brand" href="#painel"><span class="brand-mark small">M<span>.</span></span><span>Morales <b>Life OS</b></span></a>
-      <p class="nav-label">ESPAÇO PESSOAL</p>
-      <nav id="menu">
-        <a href="#painel" data-view="painel"><span>◫</span> Painel</a>
-        <a href="#agenda" data-view="agenda"><span>▦</span> Agenda e rotina</a>
-        <a href="#financeiro" data-view="financeiro"><span>◈</span> Financeiro</a>
-        <a href="#academico" data-view="academico"><span>▤</span> Acadêmico</a>
-        <a href="#profissional" data-view="profissional"><span>⌘</span> Profissional</a>
-        <a href="#saude" data-view="saude"><span>＋</span> Saúde</a>
-        <a href="#pessoal" data-view="pessoal"><span>♡</span> Social e pessoal</a>
-        <a href="#assistente" data-view="assistente"><span>✳</span> Assistente</a>
-      </nav>
-      <div class="sidebar-bottom">
-        <a href="#dados" data-view="dados"><span>⇧</span> Dados e backup</a>
-        <a href="#configuracoes" data-view="configuracoes"><span>⚙</span> Configurações</a>
-        <div class="account-mini"><span class="avatar">M</span><span id="user-email" class="user-email">Conta</span><button id="logout" title="Sair" aria-label="Sair">↗</button></div>
-      </div>
-    </aside>
-
-    <main class="main-area">
-      <header class="topbar">
-        <button id="mobile-menu" class="icon-button" aria-label="Abrir menu">☰</button>
-        <div><span class="eyebrow">MORALES LIFE OS</span><span id="page-context" class="page-context">Visão geral</span></div>
-        <div class="top-actions"><span id="sync-status" class="sync-status"><i></i> Conectando</span><button id="quick-add" class="primary">＋ <span>Novo registro</span></button></div>
-      </header>
-      <section id="view" class="view" aria-live="polite"></section>
-      <footer class="app-footer"><span>Morales Life OS</span><span>Privado · Seus dados sob seu controle</span></footer>
-    </main>
-  </div>
-
-  <dialog id="record-dialog" class="modal">
-    <form id="record-form" method="dialog">
-      <div class="modal-head"><div><p class="eyebrow">REGISTRO</p><h2 id="dialog-title">Novo registro</h2></div><button type="button" class="icon-button" id="dialog-close" aria-label="Fechar">×</button></div>
-      <div id="dialog-fields" class="form-grid"></div>
-      <div class="modal-actions"><button type="button" class="secondary" id="dialog-cancel">Cancelar</button><button type="submit" class="primary" value="save">Salvar registro</button></div>
-    </form>
-  </dialog>
-  <div id="toast" class="toast" role="status"></div>
-  <script type="module" src="app.js"></script>
-</body>
-</html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17181b"><meta name="description" content="Morales Life OS 2.0 — Organize. Execute. Evolua.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><title>Morales Life OS 2.0</title>
+</head><body>
+<section id="auth" class="auth-screen"><div class="auth-card"><div class="brand-mark">M<span>.</span></div><p class="eyebrow">PERSONAL OPERATING SYSTEM</p><h1>Morales Life OS 2.0</h1><p class="muted">Organize. Execute. Evolua.</p>
+<form id="auth-form"><label>E-mail<input id="auth-email" type="email" autocomplete="username" required></label><label>Senha<input id="auth-password" type="password" minlength="6" autocomplete="current-password" required></label><button class="primary full" id="auth-submit">Entrar</button></form><button class="text-button" id="auth-toggle" type="button">Criar minha conta</button><p id="auth-error" class="error-text"></p></div></section>
+<div id="app" class="app-shell hidden"><aside class="sidebar" id="sidebar"><a class="brand" href="#painel"><span class="brand-mark small">M<span>.</span></span><span>Morales <b>Life OS</b></span></a><p class="nav-label">MEU ESPAÇO</p>
+<nav id="menu">
+<a href="#painel" data-view="painel">◫ <span>Meu dia</span></a><a href="#agenda" data-view="agenda">▦ <span>Agenda e checklist</span></a><a href="#calendario" data-view="calendario">▦ <span>Calendário</span></a><a href="#rotina" data-view="rotina">◷ <span>Rotina semanal</span></a><a href="#habitos" data-view="habitos">✳ <span>Hábitos</span></a><a href="#projetos" data-view="projetos">⌘ <span>Projetos</span></a><a href="#academico" data-view="academico">▤ <span>Acadêmico</span></a><a href="#financeiro" data-view="financeiro">◈ <span>Financeiro</span></a><a href="#pessoal" data-view="pessoal">♡ <span>Pessoal</span></a><a href="#assistente" data-view="assistente">✧ <span>Assistente</span></a>
+</nav><div class="sidebar-bottom"><a href="#dados" data-view="dados">⇧ <span>Dados e backup</span></a><a href="#configuracoes" data-view="configuracoes">⚙ <span>Configurações</span></a><div class="account-mini"><span class="avatar">M</span><span id="user-email" class="user-email">Conta</span><button id="logout" title="Sair">↗</button></div></div></aside>
+<main class="main-area"><header class="topbar"><div><span class="eyebrow">MORALES LIFE OS 2.0</span><span id="page-context" class="page-context">Meu dia</span></div><div class="top-actions"><span id="sync-status" class="sync-status"><i></i> Conectando</span></div></header><section id="view" class="view"></section><footer class="app-footer"><span>Morales Life OS 2.0 · Organize. Execute. Evolua.</span><span>Privado · Offline com sincronização</span></footer></main><nav class="mobile-nav" id="mobile-nav" aria-label="Navegação principal"><a href="#painel" data-view="painel"><span>⌂</span><small>Início</small></a><a href="#agenda" data-view="agenda"><span>☷</span><small>Agenda</small></a><a href="#calendario" data-view="calendario"><span>▦</span><small>Calendário</small></a><a href="#rotina" data-view="rotina"><span>◷</span><small>Rotina</small></a><a href="#financeiro" data-view="financeiro"><span>◈</span><small>Finanças</small></a><button type="button" id="mobile-more-toggle"><span>•••</span><small>Mais</small></button><div class="mobile-more" id="mobile-more"><a href="#habitos" data-view="habitos">Hábitos</a><a href="#projetos" data-view="projetos">Projetos</a><a href="#academico" data-view="academico">Acadêmico</a><a href="#pessoal" data-view="pessoal">Pessoal</a><a href="#assistente" data-view="assistente">Assistente</a><a href="#dados" data-view="dados">Dados e backup</a><a href="#configuracoes" data-view="configuracoes">Configurações</a></div></nav></div>
+<dialog id="day-dialog" class="modal day-modal"><div class="modal-head"><div><p class="eyebrow">AGENDA DO DIA</p><h2 id="day-dialog-title">Compromissos</h2></div><button type="button" class="icon-button" id="day-dialog-close">×</button></div><div id="day-dialog-content"></div><div class="modal-actions"><button type="button" class="secondary" id="day-dialog-close-2">Fechar</button><button type="button" class="primary" id="day-add-task">＋ Adicionar compromisso</button></div></dialog>
+<dialog id="record-dialog" class="modal"><form id="record-form" method="dialog"><div class="modal-head"><div><p class="eyebrow">CADASTRO</p><h2 id="dialog-title">Novo registro</h2></div><button type="button" class="icon-button" id="dialog-close">×</button></div><div id="dialog-fields" class="form-grid"></div><div class="modal-actions"><button type="button" class="secondary" id="dialog-cancel">Cancelar</button><button type="submit" class="primary" value="save">Salvar</button></div></form></dialog><div id="toast" class="toast" role="status"></div>
+<script type="module" src="app.js"></script></body></html>
