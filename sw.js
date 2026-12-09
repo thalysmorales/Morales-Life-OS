@@ -1,10 +1,11 @@
 
-const CACHE = 'morales-life-os-v2.2';
+const CACHE = 'morales-life-os-v2.3';
 
 const FILES = [
   './',
   './index.html',
   './style.css',
+  './financeiro.js',
   './app.js',
   './manifest.webmanifest',
   './icons/icon-192.svg'
